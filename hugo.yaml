@@ -26,8 +26,8 @@ markup:
     endLevel: 3
   goldmark:
     renderer:
-      # 記事中の <iframe>（SpeakerDeck など）のため。自分の記事だけを書く前提で許可
-      unsafe: true
+      # 記事中の生 HTML は無効。埋め込みは shortcode（speakerdeck, x, youtube, img）を使う
+      unsafe: false
   highlight:
     noClasses: false # インライン style を出さない（CSP のため）
 

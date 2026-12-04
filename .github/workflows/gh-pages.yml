@@ -8,6 +8,7 @@ on:
 
 env:
   HUGO_VERSION: 0.171.0
+  HUGO_SHA256: 1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150 # hugo_${HUGO_VERSION}_linux-amd64.tar.gz
   TCARDGEN_VERSION: v0.10.0
   KINTO_COMMIT: 6886bb27d5c4de48d66ee87d7a5143220e4b88dd
 
@@ -18,20 +19,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          persist-credentials: false
           fetch-depth: 0 # .GitInfo / .Lastmod 用
 
       - name: Setup Hugo
         run: |
           base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
           curl -fsSLO "$base/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
-          curl -fsSLO "$base/hugo_${HUGO_VERSION}_checksums.txt"
-          sha256sum --ignore-missing -c "hugo_${HUGO_VERSION}_checksums.txt"
+          echo "${HUGO_SHA256}  hugo_${HUGO_VERSION}_linux-amd64.tar.gz" | sha256sum -c -
           sudo tar -xzf "hugo_${HUGO_VERSION}_linux-amd64.tar.gz" -C /usr/local/bin hugo
           hugo version
 
-      - uses: actions/setup-go@v7
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version: stable
 
@@ -51,7 +52,7 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: public
 
@@ -70,4 +71,4 @@ jobs:
       cancel-in-progress: false
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

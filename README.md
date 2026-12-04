@@ -32,9 +32,10 @@ hugo new posts/category/go/2026/12/04/index.md
 ## セキュリティ方針
 
 - JS は読み込まない (GoatCounter のみ。`hugo.yaml` の `params.goatCounter` を空にすると外れる)
-- CSP は `<meta>` で設定 (`layouts/partials/head.html`)。iframe は SpeakerDeck / YouTube(nocookie) のみ許可。他の埋め込み元を使うときは `frame-src` に追加する
+- CSP は `<meta>` で設定 (`layouts/partials/head.html`)。iframe は SpeakerDeck / YouTube(nocookie) のみ許可 (`{{< speakerdeck id="..." title="..." >}}`)。他の埋め込み元を使うときは `frame-src` に追加する
 - X の埋め込み (`{{< x user="..." id="..." >}}`) は外部スクリプトを読み込まない。ビルド時に oEmbed (`publish.x.com`) からツイート本文のテキストだけを取得して描画し、取得できなければリンク表示に戻る（ビルドは失敗しない。警告がログに出る）。ビルド時の外部アクセスは `hugo.yaml` の `security.http.urls` でこの 1 つだけ許可している
-- 記事内の生 HTML は許可している (`markup.goldmark.renderer.unsafe`)。自分の記事だけを書く前提
+- 記事内の生 HTML は無効 (`markup.goldmark.renderer.unsafe: false`)。埋め込みは shortcode (`speakerdeck` / `x` / `youtube` / `img`) を使う。インラインスタイルも使わないので CSP は `unsafe-inline` なし
+- GitHub Actions は commit SHA で固定し、Hugo 本体は SHA256 を検証してからインストールする。Dependabot (`.github/dependabot.yml`) が月次で Actions の更新 PR を出す
 
 ## OGP 画像
 
