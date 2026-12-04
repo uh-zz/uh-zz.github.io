@@ -9,5 +9,9 @@
   <details class="toc"><summary>目次</summary>{{ .TableOfContents }}</details>
   {{- end }}
   <div class="content">{{ .Content }}</div>
+  <nav class="post-end" aria-label="記事の末尾">
+    <a href="#top">↑ ページの先頭へ</a>
+    <a href="{{ "/posts/" | relURL }}">← 記事一覧へ</a>
+  </nav>
 </article>
 {{ end }}

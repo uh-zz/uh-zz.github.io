@@ -45,3 +45,6 @@ th, td { padding: .4rem .8rem; border: 1px solid var(--border); }
 blockquote.tweet { color: var(--fg); border-left-color: var(--link); }
 blockquote.tweet p { margin: .6rem 0; white-space: pre-line; }
 blockquote.tweet a { font-size: .85rem; }
+.post-end { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .95rem; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
