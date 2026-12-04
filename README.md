@@ -2,13 +2,26 @@
 
 Hugo 製の個人ブログ。テーマは使わず、`layouts/` と `assets/css/` に最小構成を自前で置いている。
 
-## ローカル確認
+## ローカルで書く・確認する
 
-Hugo (CI と同じ 0.140.2 推奨) を入れて:
+Hugo 0.140.2 (CI と同じ) が必要。
 
 ```bash
-hugo server
+hugo server -D
 ```
+
+- http://localhost:1313 で確認できる。保存すると自動でリロードされる
+- `-D` で `draft: true` の下書きも表示する（公開ビルドでは出ない）
+- GoatCounter は本番ビルドのみ読み込むので、ローカルのアクセスは計測されない
+- OGP 画像の自動生成は CI でだけ動く。ローカルでは既定画像になる（下の「OGP 画像」参照）
+
+### 記事を追加する
+
+```bash
+hugo new posts/category/go/2026/12/04/index.md
+```
+
+`archetypes/default.md` の雛形（`draft: true`、`author`、`categories`、`tags` 入り）ができる。画像は同じディレクトリに置く。公開するときは `draft: true` を消す。
 
 ## 構成
 
