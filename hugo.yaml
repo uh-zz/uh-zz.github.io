@@ -1,7 +1,7 @@
 baseURL: https://uh-zz.github.io/
 locale: ja
 defaultContentLanguage: ja
-title: 'puffer-fish'
+title: 'reo.log'
 
 enableEmoji: true
 enableGitInfo: true
@@ -46,7 +46,6 @@ outputs:
   home: [HTML, RSS]
 
 params:
-  description: 振り返り多めです
   author: Reo Uehara
   ogImage: images/bio_1.jpg
   gitRepo: https://github.com/uh-zz/uh-zz.github.io
