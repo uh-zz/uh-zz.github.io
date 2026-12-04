@@ -4,7 +4,7 @@ Hugo 製の個人ブログ。テーマは使わず、`layouts/` と `assets/css/
 
 ## ローカルで書く・確認する
 
-Hugo 0.140.2 (CI と同じ) が必要。
+Hugo 0.171.0 (CI と同じ。0.156 以降が必要) が必要。
 
 ```bash
 hugo server -D

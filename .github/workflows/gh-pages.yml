@@ -7,7 +7,7 @@ on:
   pull_request: # ビルド確認のみ。デプロイはしない
 
 env:
-  HUGO_VERSION: 0.140.2
+  HUGO_VERSION: 0.171.0
   TCARDGEN_VERSION: v0.10.0
   KINTO_COMMIT: 6886bb27d5c4de48d66ee87d7a5143220e4b88dd
 
@@ -18,16 +18,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # .GitInfo / .Lastmod 用
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: ${{ env.HUGO_VERSION }}
+        run: |
+          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          curl -fsSLO "$base/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl -fsSLO "$base/hugo_${HUGO_VERSION}_checksums.txt"
+          sha256sum --ignore-missing -c "hugo_${HUGO_VERSION}_checksums.txt"
+          sudo tar -xzf "hugo_${HUGO_VERSION}_linux-amd64.tar.gz" -C /usr/local/bin hugo
+          hugo version
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version: stable
 
@@ -47,7 +51,7 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: public
           path: public
@@ -61,7 +65,7 @@ jobs:
     concurrency:
       group: deploy
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: public
           path: public

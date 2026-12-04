@@ -1,6 +1,6 @@
 {{ define "main" }}
-{{- $a := site.Data.author -}}
-{{- $s := site.Data.en.sections -}}
+{{- $a := hugo.Data.author -}}
+{{- $s := hugo.Data.en.sections -}}
 <section id="about" class="profile">
   <img src="{{ ($a.image | default "images/bio.jpg") | relURL }}" alt="" width="96" height="96">
   <div>

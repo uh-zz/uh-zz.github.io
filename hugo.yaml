@@ -1,5 +1,5 @@
 baseURL: https://uh-zz.github.io/
-languageCode: ja
+locale: ja
 defaultContentLanguage: ja
 title: 'puffer-fish'
 
