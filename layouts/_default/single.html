@@ -5,9 +5,13 @@
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
     {{ range .GetTerms "tags" }}<a class="tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
   </p>
-  {{- if and (gt .WordCount 400) (.TableOfContents) }}
+  {{- if and (ge (len .Fragments.Identifiers) 3) .TableOfContents }}
   <details class="toc"><summary>目次</summary>{{ .TableOfContents }}</details>
   {{- end }}
   <div class="content">{{ .Content }}</div>
+  <nav class="post-end" aria-label="記事の末尾">
+    <a href="#top">↑ ページの先頭へ</a>
+    <a href="{{ "/posts/" | relURL }}">← 記事一覧へ</a>
+  </nav>
 </article>
 {{ end }}

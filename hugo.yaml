@@ -5,6 +5,8 @@ title: 'reo.log'
 
 enableEmoji: true
 enableGitInfo: true
+# 日本語の文字数を正しく数える（目次・要約・読了時間のため）
+hasCJKLanguage: true
 pagination:
   pagerSize: 30
 
@@ -23,7 +25,7 @@ taxonomies:
 markup:
   tableOfContents:
     startLevel: 2
-    endLevel: 4
+    endLevel: 3
   goldmark:
     renderer:
       # 記事中の <iframe>（SpeakerDeck など）のため。自分の記事だけを書く前提で許可
