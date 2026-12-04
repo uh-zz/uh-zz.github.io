@@ -10,7 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['computer-science']
+tags: ['コンピュータサイエンス', 'OS', '並行処理']
 categories: ['computer-science']
 ---
 

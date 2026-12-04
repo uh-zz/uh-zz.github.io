@@ -12,7 +12,7 @@ menu:
     weight: 30
 images:
   - ogp/2025_12_31.png
-tags: ['雑談']
+tags: ['振り返り', 'Go', 'カンファレンス', '大学', 'アクアリウム']
 categories: ['雑談']
 ---
 

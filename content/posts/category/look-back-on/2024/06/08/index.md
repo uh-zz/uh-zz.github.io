@@ -12,7 +12,7 @@ menu:
     weight: 40
 images:
   - ogp/go_conference_2024.png
-tags: ['Go', 'ポエム']
+tags: ['Go', 'カンファレンス', '登壇']
 categories: ['振り返り']
 ---
 
