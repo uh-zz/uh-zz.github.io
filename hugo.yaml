@@ -36,6 +36,12 @@ privacy:
   youtube:
     privacyEnhanced: true # youtube-nocookie.com を使う
 
+# 外部へのビルド時アクセスは X の oEmbed (ツイート本文の取得) だけを許可する
+security:
+  http:
+    methods: ['GET']
+    urls: ['^https://publish\.twitter\.com/oembed\?']
+
 outputs:
   home: [HTML, RSS]
 
