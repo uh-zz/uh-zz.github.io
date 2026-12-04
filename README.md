@@ -1,4 +1,4 @@
-# puffer-fish
+# the reo site
 
 Hugo 製の個人ブログ。テーマは使わず、`layouts/` と `assets/css/` に最小構成を自前で置いている。
 
