@@ -1,7 +1,7 @@
 baseURL: https://uh-zz.github.io/
 locale: ja
 defaultContentLanguage: ja
-title: 'the reo site'
+title: 'reo.log'
 
 enableEmoji: true
 enableGitInfo: true
