@@ -3,6 +3,5 @@ description: uh-zz's technical blog.
 openGraph:
   title: the reo site
   type: website
-  description: 振り返り多めです
   image: images/bio_1.jpg
   url: https://uh-zz.github.io/
