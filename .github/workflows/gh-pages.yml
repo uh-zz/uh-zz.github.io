@@ -3,40 +3,71 @@ name: GitHub Pages
 on:
   push:
     branches:
-      - source # Set a branch name to trigger deployment
-  pull_request:
+      - source
+  pull_request: # ビルド確認のみ。デプロイはしない
+
+env:
+  HUGO_VERSION: 0.140.2
+  TCARDGEN_VERSION: v0.10.0
+  KINTO_COMMIT: 6886bb27d5c4de48d66ee87d7a5143220e4b88dd
+
+permissions:
+  contents: read
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    concurrency:
-      group: ${{ github.workflow }}-${{ github.ref }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
-          submodules: true # Fetch Hugo themes (true OR recursive)
-          fetch-depth: 0 # Fetch all history for .GitInfo and .Lastmod
+          fetch-depth: 0 # .GitInfo / .Lastmod 用
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
-          extended: true
+          hugo-version: ${{ env.HUGO_VERSION }}
 
-      - name: Install npm
-        run: npm install
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+
+      - name: Install tcardgen
+        run: go install github.com/Ladicle/tcardgen@${{ env.TCARDGEN_VERSION }}
+
+      - name: Fetch fonts (Kinto Sans, OFL)
+        run: |
+          git clone --quiet https://github.com/ookamiinc/kinto /tmp/kinto
+          git -C /tmp/kinto checkout --quiet "$KINTO_COMMIT"
+          mkdir -p /tmp/fonts
+          cp /tmp/kinto/"Kinto Sans"/KintoSans-{Bold,Medium,Regular}.ttf /tmp/fonts/
+
+      - name: Generate OGP images
+        run: scripts/gen-ogp.sh /tmp/fonts
 
       - name: Build
         run: hugo --minify
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public
+          path: public
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/source'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: deploy
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: public
+          path: public
+
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
-        # If you're changing the branch from main,
-        # also change the `main` in `refs/heads/main`
-        # below accordingly.
-        # if: ${{ github.ref == 'refs/heads/main' }}
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: main

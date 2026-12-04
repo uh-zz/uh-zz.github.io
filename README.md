@@ -1,30 +1,35 @@
 # puffer-fish
 
-### for local
+Hugo 製の個人ブログ。テーマは使わず、`layouts/` と `assets/css/` に最小構成を自前で置いている。
 
-Synchronize submodules
+## ローカル確認
 
-```
-git submodule update --init --recursive
-```
+Hugo (CI と同じ 0.140.2 推奨) を入れて:
 
-```
-npm install
+```bash
+hugo server
 ```
 
-#### Start Server
+## 構成
 
-```
-hugo server --theme toha --watch --disableFastRender --ignoreCache
-```
+- `layouts/` … テンプレート (トップ / 一覧 / 記事 / タグ / 404 とショートコード `img` `x` `youtube`)
+- `assets/css/` … CSS。ダークモードは `prefers-color-scheme` のみ (JS なし)。`chroma.css` はコードハイライト用 (`hugo gen chromastyles` で生成)
+- `data/` … プロフィール・経歴 (トップに表示)
 
-#### generate ogp
+## セキュリティ方針
 
-```
-tcardgen \
-    -c tcardgen.config.yaml \
-    --fontDir static/fonts/kinto \
-    --output static/ogp \
-    --template static/ogp/title_template.png \
-    content/posts/category/look-back-on/2024/06/08/index.md
-```
+- JS は読み込まない (GoatCounter のみ。`hugo.yaml` の `params.goatCounter` を空にすると外れる)
+- CSP は `<meta>` で設定 (`layouts/partials/head.html`)。iframe は SpeakerDeck / YouTube(nocookie) / Notion のみ許可。他の埋め込み元を使うときは `frame-src` に追加する
+- X の埋め込みは外部スクリプトを避けるためリンク表示のみ
+- 記事内の生 HTML は許可している (`markup.goldmark.renderer.unsafe`)。自分の記事だけを書く前提
+
+## OGP 画像
+
+- 記事の front matter で `images: [ogp/xxx.png]` を指定するとそれを使う
+- 指定がなければ、CI のビルド時に `scripts/gen-ogp.sh` が `tcardgen` で `static/ogp/auto/` に自動生成した画像を使う (コミットしない)
+- どちらもなければ `images/bio_1.jpg`
+- ローカルで生成したい場合は `tcardgen` と Kinto Sans (`KintoSans-{Bold,Medium,Regular}.ttf`) を用意して `scripts/gen-ogp.sh <fontDir>`
+
+## デプロイ
+
+`source` ブランチへの push で GitHub Actions がビルドし、`main` に公開する。PR ではビルドのみでデプロイはしない。

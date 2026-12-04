@@ -1,0 +1,3 @@
+{{- /* インライン style を使わない YouTube 埋め込み（CSP 用）。youtube-nocookie を使う */ -}}
+{{- $id := .Get 0 | default (.Get "id") -}}
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="YouTube video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
