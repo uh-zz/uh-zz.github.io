@@ -1,7 +1,0 @@
-{{ define "main" }}
-<h1>{{ .Title }}</h1>
-<p class="muted">内容が少ない、または更新予定のない記事です。一覧・タグ・RSS には出さず、URL だけ残しています。</p>
-<ul class="posts">
-  {{ range (where site.RegularPages "Params.archived" true).ByPublishDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
-</ul>
-{{ end }}

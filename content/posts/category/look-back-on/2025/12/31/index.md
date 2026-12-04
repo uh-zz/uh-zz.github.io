@@ -103,6 +103,3 @@ categories: ['雑談']
 
 来年はいよいよ 30 代に突入するので、周囲に貢献できるよう積極的にギバーに徹することを抱負にします。
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)

@@ -239,8 +239,4 @@ Go に限らない話も多く、特に TFBO フローは言語問わず開発�
 
 {{< img src="/posts/category/look-back-on/2024/12/31/2024_year_in_code.png" title="2024 year in code"width="500">}}
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)
-
 [^1]: 下半期ぜんぜんポストしてなかったので反省しました。

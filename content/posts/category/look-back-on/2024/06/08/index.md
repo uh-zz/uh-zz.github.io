@@ -205,6 +205,3 @@ MVS について、どこかで調べたことがあったので半信半疑だ�
 
 来年の Go Conference も楽しみにしてます :wave:
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)
