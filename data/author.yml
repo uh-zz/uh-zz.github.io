@@ -9,9 +9,3 @@ image: 'images/bio.jpg'
 # give your contact information. they will be used in the footer
 contactInfo:
   email: 'uhzz.contact@gmail.com'
-
-# a summary of what you do
-summary:
-  - I am a Software Engineer in Tokyo.
-  - 東京でソフトウェアエンジニアをしています
-  - I work with Go and I am Gopher.

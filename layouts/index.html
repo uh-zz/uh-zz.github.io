@@ -5,7 +5,6 @@
   <img src="{{ ($a.image | default "images/bio.jpg") | relURL }}" alt="" width="96" height="96">
   <div>
     <h1>{{ $a.name }}</h1>
-    {{ range $a.summary }}<p>{{ . }}</p>{{ end }}
     <p class="links">
       {{ range $s.about.socialLinks }}<a rel="me noopener" href="{{ .url }}">{{ .name }}</a>{{ end }}
     </p>
