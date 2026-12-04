@@ -2,14 +2,6 @@
 title: 'メモリ管理'
 date: 2020-10-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: メモリ管理
-    identifier: memory-management
-    parent: computer-science
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['コンピュータサイエンス', 'OS']
 categories: ['computer-science']
 ---

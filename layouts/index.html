@@ -1,12 +1,11 @@
 {{ define "main" }}
-{{- $a := hugo.Data.author -}}
-{{- $s := hugo.Data.en.sections -}}
+{{- $p := hugo.Data.profile -}}
 <section id="about" class="profile">
-  <img src="{{ ($a.image | default "images/bio.jpg") | relURL }}" alt="" width="96" height="96">
+  <img src="{{ $p.image | relURL }}" alt="" width="96" height="96">
   <div>
-    <h1>{{ $a.name }}</h1>
+    <h1>{{ $p.name }}</h1>
     <p class="links">
-      {{ range $s.about.socialLinks }}<a rel="me noopener" href="{{ .url }}">{{ .name }}</a>{{ end }}
+      {{ range $p.socialLinks }}<a rel="me noopener" href="{{ .url }}">{{ .name }}</a>{{ end }}
     </p>
   </div>
 </section>
@@ -19,26 +18,22 @@
   <p><a href="{{ "/posts/" | relURL }}">すべての記事 →</a></p>
 </section>
 
-{{ with $s.experiences }}
 <section>
   <h2>Experiences</h2>
   <ul class="plain">
-    {{ range .experiences }}{{ $c := .company }}{{ range .positions }}
+    {{ range hugo.Data.experiences }}{{ $c := .company }}{{ range .positions }}
     <li><strong><a href="{{ $c.url }}" rel="noopener">{{ $c.name }}</a></strong> — {{ .designation }}
       <span class="muted">{{ .start }} – {{ .end | default "Present" }}</span></li>
     {{ end }}{{ end }}
   </ul>
 </section>
-{{ end }}
 
-{{ with $s.education }}
 <section>
   <h2>Education</h2>
   <ul class="plain">
-    {{ range .degrees }}
-    <li><strong>{{ .institution.name }}</strong> — {{ .name }} <span class="muted">{{ .timeframe }}</span></li>
+    {{ range hugo.Data.education }}
+    <li><strong>{{ .institution }}</strong> — {{ .name }} <span class="muted">{{ .timeframe }}</span></li>
     {{ end }}
   </ul>
 </section>
-{{ end }}
 {{ end }}

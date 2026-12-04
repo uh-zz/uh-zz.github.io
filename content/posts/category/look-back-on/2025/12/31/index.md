@@ -4,12 +4,6 @@ description: 2025年を振り返りました
 author: ['@_uhzz_']
 lastmod: 2025-12-31T03:56:24+09:00
 publishDate: 2025-12-31T12:32:01+09:00
-menu:
-  sidebar:
-    name: 2025年の振り返り
-    identifier: 2025-look-back-on
-    parent: look-back-on
-    weight: 30
 images:
   - ogp/2025_12_31.png
 tags: ['振り返り', 'Go', 'カンファレンス', '大学', 'アクアリウム']
@@ -35,7 +29,7 @@ categories: ['雑談']
 
 #### 発表資料
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/fb6c159c242c4e2dbb4ebdf94754f8c5" title=" Goで実現するGraceful Shutdown ~実運用での課題と解決策~ / Go Conference 2025" allowfullscreen="true" data-ratio="1.3333333333333333"></iframe>
+{{< speakerdeck id="fb6c159c242c4e2dbb4ebdf94754f8c5" title="Goで実現するGraceful Shutdown ~実運用での課題と解決策~ / Go Conference 2025" ratio="4 / 3" >}}
 
 #### 登壇レポ
 
@@ -61,7 +55,7 @@ categories: ['雑談']
 
 2025/04 時点に作成したスライドですが、この 8 ヶ月でかなり進歩していることに気づき過渡期の真っ只中にいることを実感します。
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/d2eae39037fc4462996f319f55800043" title="MCP調べてみました！ / Exploring MCP" allowfullscreen="true" data-ratio="1.3333333333333333"></iframe>
+{{< speakerdeck id="d2eae39037fc4462996f319f55800043" title="MCP調べてみました！ / Exploring MCP" ratio="4 / 3" >}}
 
 ## プライベート
 

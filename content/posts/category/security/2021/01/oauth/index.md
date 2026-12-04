@@ -2,14 +2,6 @@
 title: 'OAuth について'
 date: 2021-01-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: OAuth について
-    identifier: oauth
-    parent: security
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['セキュリティ', 'OAuth']
 categories: ['security', 'oauth']
 ---

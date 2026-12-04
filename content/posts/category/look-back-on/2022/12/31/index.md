@@ -2,14 +2,6 @@
 title: '2022年の振り返り'
 date: 2022-12-31T09:00:00+09:00
 description: 2022年を振り返りました
-menu:
-  sidebar:
-    name: 2022年の振り返り
-    identifier: 2022-look-back-on
-    parent: look-back-on
-    weight: 20
-images:
-  - images/bio_1.jpg
 tags: ['振り返り', '大学', '転職']
 categories: ['Basic']
 ---

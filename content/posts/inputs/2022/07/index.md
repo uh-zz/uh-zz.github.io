@@ -2,14 +2,6 @@
 title: '読んだ記事とか本とか'
 date: 2022-07-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: 2022/07
-    identifier: 07
-    parent: inputs
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['読書', 'アーキテクチャ']
 ---
 

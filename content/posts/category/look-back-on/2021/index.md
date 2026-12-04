@@ -2,14 +2,6 @@
 title: '2021年の振り返り'
 date: 2021-12-31T18:07:06+09:00
 description: 2021年を振り返りました
-menu:
-  sidebar:
-    name: 2021年の振り返り
-    identifier: 2021-look-back-on
-    parent: look-back-on
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['振り返り', '転職']
 categories: ['Basic']
 ---
@@ -146,7 +138,6 @@ T シャツ獲得！の要件を満たしたので現在、発送待ちです。
 
 (運営の方ありがとうございます！)
 
-<br>
 
 来年は、もっともっと関わっていくぞ〜の気持ちになりました。
 
