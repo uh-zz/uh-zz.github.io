@@ -33,7 +33,7 @@ hugo new posts/category/go/2026/12/04/index.md
 
 - JS は読み込まない (GoatCounter のみ。`hugo.yaml` の `params.goatCounter` を空にすると外れる)
 - CSP は `<meta>` で設定 (`layouts/partials/head.html`)。iframe は SpeakerDeck / YouTube(nocookie) / Notion のみ許可。他の埋め込み元を使うときは `frame-src` に追加する
-- X の埋め込み (`{{< x user="..." id="..." >}}`) は外部スクリプトを読み込まない。ビルド時に oEmbed (`publish.twitter.com`) からツイート本文のテキストだけを取得して描画し、取得できなければリンク表示に戻る（ビルドは失敗しない。警告がログに出る）。ビルド時の外部アクセスは `hugo.yaml` の `security.http.urls` でこの 1 つだけ許可している
+- X の埋め込み (`{{< x user="..." id="..." >}}`) は外部スクリプトを読み込まない。ビルド時に oEmbed (`publish.x.com`) からツイート本文のテキストだけを取得して描画し、取得できなければリンク表示に戻る（ビルドは失敗しない。警告がログに出る）。ビルド時の外部アクセスは `hugo.yaml` の `security.http.urls` でこの 1 つだけ許可している
 - 記事内の生 HTML は許可している (`markup.goldmark.renderer.unsafe`)。自分の記事だけを書く前提
 
 ## OGP 画像

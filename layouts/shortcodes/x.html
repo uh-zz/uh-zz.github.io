@@ -6,7 +6,7 @@
 {{- $user := .Get "user" -}}
 {{- $id := .Get "id" -}}
 {{- $url := printf "https://x.com/%s/status/%s" $user $id -}}
-{{- $endpoint := site.Params.xOembed | default "https://publish.twitter.com/oembed" -}}
+{{- $endpoint := site.Params.xOembed | default "https://publish.x.com/oembed" -}}
 {{- $text := "" -}}
 {{- $api := printf "%s?url=%s&omit_script=1&dnt=1" $endpoint (urlquery $url) -}}
 {{- with try (resources.GetRemote $api) -}}
