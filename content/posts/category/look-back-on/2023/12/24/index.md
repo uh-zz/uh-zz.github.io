@@ -12,7 +12,7 @@ menu:
     weight: 30
 images:
   - ogp/2023_12_24.png
-tags: ['雑談']
+tags: ['振り返り', '大学', '副業']
 categories: ['雑談']
 ---
 

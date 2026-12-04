@@ -10,7 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['Basic']
+tags: ['大学', 'Notion']
 categories: ['Basic']
 ---
 

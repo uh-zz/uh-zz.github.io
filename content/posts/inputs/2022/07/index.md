@@ -10,6 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
+tags: ['読書', 'アーキテクチャ']
 ---
 
 ## はじめに

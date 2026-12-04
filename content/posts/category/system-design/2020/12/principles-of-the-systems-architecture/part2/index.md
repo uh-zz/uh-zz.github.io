@@ -10,7 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['system-design', 'ddd']
+tags: ['システム設計', 'DDD']
 categories: ['system-design', 'ddd']
 ---
 

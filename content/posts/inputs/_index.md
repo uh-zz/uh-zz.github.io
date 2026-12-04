@@ -5,6 +5,4 @@ menu:
     name: Inputs
     identifier: inputs
     weight: 20
-tags: ['Basic']
-categories: ['Basic']
 ---

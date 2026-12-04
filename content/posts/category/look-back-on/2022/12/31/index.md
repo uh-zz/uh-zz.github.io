@@ -10,7 +10,7 @@ menu:
     weight: 20
 images:
   - images/bio_1.jpg
-tags: ['Basic']
+tags: ['振り返り', '大学', '転職']
 categories: ['Basic']
 ---
 
