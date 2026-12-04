@@ -40,7 +40,7 @@ privacy:
 security:
   http:
     methods: ['GET']
-    urls: ['^https://publish\.twitter\.com/oembed\?']
+    urls: ['^https://publish\.(x|twitter)\.com/oembed\?']
 
 outputs:
   home: [HTML, RSS]
