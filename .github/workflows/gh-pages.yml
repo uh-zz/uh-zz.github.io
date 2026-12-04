@@ -51,9 +51,8 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-pages-artifact@v5
         with:
-          name: public
           path: public
 
   deploy:
@@ -61,18 +60,14 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/source'
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      pages: write # Pages へのデプロイ
+      id-token: write # デプロイ元の検証 (OIDC)
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     concurrency:
-      group: deploy
+      group: pages
+      cancel-in-progress: false
     steps:
-      - uses: actions/download-artifact@v8
-        with:
-          name: public
-          path: public
-
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: main
-          publish_dir: ./public
+      - id: deployment
+        uses: actions/deploy-pages@v5

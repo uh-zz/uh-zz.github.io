@@ -45,4 +45,6 @@ hugo new posts/category/go/2026/12/04/index.md
 
 ## デプロイ
 
-`source` ブランチへの push で GitHub Actions がビルドし、`main` に公開する。PR ではビルドのみでデプロイはしない。
+`source` ブランチへの push で GitHub Actions がビルドし、公式の `actions/deploy-pages` で GitHub Pages に公開する（`main` ブランチは使わない）。PR ではビルドのみでデプロイはしない。
+
+リポジトリの Settings → Pages → Build and deployment → Source を **GitHub Actions** にしておく必要がある。
