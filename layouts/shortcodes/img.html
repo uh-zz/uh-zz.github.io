@@ -1,0 +1,5 @@
+{{- $w := .Get "width" | default "500" -}}
+<figure>
+  <img src="{{ .Get "src" }}" alt="{{ .Get "title" }}" loading="lazy" width="{{ $w }}">
+  {{- with .Get "title" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

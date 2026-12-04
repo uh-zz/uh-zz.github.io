@@ -1,0 +1,45 @@
+{{ define "main" }}
+{{- $a := hugo.Data.author -}}
+{{- $s := hugo.Data.en.sections -}}
+<section id="about" class="profile">
+  <img src="{{ ($a.image | default "images/bio.jpg") | relURL }}" alt="" width="96" height="96">
+  <div>
+    <h1>{{ $a.name }}</h1>
+    {{ range $a.summary }}<p>{{ . }}</p>{{ end }}
+    <p class="links">
+      {{ range $s.about.socialLinks }}<a rel="me noopener" href="{{ .url }}">{{ .name }}</a>{{ end }}
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Recent posts</h2>
+  <ul class="posts">
+    {{ range first 10 (where site.RegularPages "Section" "posts").ByPublishDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
+  </ul>
+  <p><a href="{{ "/posts/" | relURL }}">すべての記事 →</a></p>
+</section>
+
+{{ with $s.experiences }}
+<section>
+  <h2>Experiences</h2>
+  <ul class="plain">
+    {{ range .experiences }}{{ $c := .company }}{{ range .positions }}
+    <li><strong><a href="{{ $c.url }}" rel="noopener">{{ $c.name }}</a></strong> — {{ .designation }}
+      <span class="muted">{{ .start }} – {{ .end | default "Present" }}</span></li>
+    {{ end }}{{ end }}
+  </ul>
+</section>
+{{ end }}
+
+{{ with $s.education }}
+<section>
+  <h2>Education</h2>
+  <ul class="plain">
+    {{ range .degrees }}
+    <li><strong>{{ .institution.name }}</strong> — {{ .name }} <span class="muted">{{ .timeframe }}</span></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}

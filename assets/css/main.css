@@ -1,0 +1,44 @@
+:root {
+  --bg: #fff; --fg: #222; --muted: #666; --link: #0b5cad; --border: #e2e2e2; --code-bg: #f6f8fa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; padding: 0 1rem; max-width: 46rem;
+  background: var(--bg); color: var(--fg);
+  font: 16px/1.8 system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+}
+a { color: var(--link); }
+h1, h2, h3, h4 { line-height: 1.4; }
+h2 { margin-top: 2.2rem; padding-bottom: .2rem; border-bottom: 1px solid var(--border); }
+img, iframe, video { max-width: 100%; height: auto; }
+iframe { border: 0; border-radius: 6px; box-shadow: 0 5px 40px rgba(0,0,0,.2); }
+.site-header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid var(--border); }
+.site-title { font-weight: 700; font-size: 1.2rem; color: var(--fg); text-decoration: none; }
+.site-header nav a { margin-left: 1rem; color: var(--fg); }
+.site-footer { margin: 4rem 0 2rem; color: var(--muted); text-align: center; }
+.profile { display: flex; gap: 1.5rem; align-items: center; margin-top: 2rem; }
+.profile img { border-radius: 50%; flex: none; }
+.profile h1 { margin: 0 0 .3rem; }
+.profile p { margin: .2rem 0; }
+.links a { margin-right: 1rem; }
+ul.posts, ul.plain { list-style: none; padding: 0; }
+ul.posts li, ul.plain li { padding: .25rem 0; }
+ul.posts time, .muted, .meta { color: var(--muted); font-size: .9rem; }
+ul.posts time { margin-right: .8rem; font-variant-numeric: tabular-nums; }
+ul.terms { padding-left: 1.2rem; }
+.tag { margin-left: .6rem; }
+.toc { margin: 1.5rem 0; padding: .6rem 1rem; border: 1px solid var(--border); border-radius: 6px; }
+.toc ul { padding-left: 1.2rem; margin: .3rem 0; }
+.content img { display: block; margin: 1rem 0; }
+figure { margin: 1rem 0; }
+figcaption { color: var(--muted); font-size: .85rem; }
+blockquote { margin: 1rem 0; padding: .1rem 1rem; border-left: 4px solid var(--border); color: var(--muted); }
+pre { padding: 1rem; overflow-x: auto; border-radius: 6px; font-size: .88rem; line-height: 1.6; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+:not(pre) > code { padding: .1em .35em; background: var(--code-bg); border-radius: 4px; font-size: .9em; }
+table { border-collapse: collapse; display: block; overflow-x: auto; }
+th, td { padding: .4rem .8rem; border: 1px solid var(--border); }
+@media (max-width: 560px) { .profile { flex-direction: column; text-align: center; } .site-header { flex-direction: column; } .site-header nav a:first-child { margin-left: 0; } }
+.speakerdeck-iframe { width: 100%; aspect-ratio: 16 / 9; }
+.video { position: relative; aspect-ratio: 16 / 9; margin: 1rem 0; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
