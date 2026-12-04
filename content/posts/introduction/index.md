@@ -9,8 +9,9 @@ menu:
     weight: 1
 images:
   - images/bio_1.jpg
-tags: ['自己紹介']
-categories: ['Basic']
+archived: true
+sitemap:
+  disable: true
 ---
 
 はじめまして！

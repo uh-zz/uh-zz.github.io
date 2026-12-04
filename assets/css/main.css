@@ -45,3 +45,4 @@ th, td { padding: .4rem .8rem; border: 1px solid var(--border); }
 blockquote.tweet { color: var(--fg); border-left-color: var(--link); }
 blockquote.tweet p { margin: .6rem 0; white-space: pre-line; }
 blockquote.tweet a { font-size: .85rem; }
+.notice { padding: .5rem 1rem; border: 1px solid var(--border); border-radius: 6px; color: var(--muted); }

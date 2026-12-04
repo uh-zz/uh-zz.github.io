@@ -9,8 +9,9 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['大学', 'Notion']
-categories: ['Basic']
+archived: true
+sitemap:
+  disable: true
 ---
 
 <iframe src="https://billowy-seed-d7a.notion.site/ebd/709ba86ae18d43b5b7b4aa0e5b92f912?v=722bec42fbd746df8f307976937167ab" width="100%" height="600" frameborder="0" allowfullscreen></iframe>
