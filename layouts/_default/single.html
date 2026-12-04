@@ -1,9 +1,6 @@
 {{ define "main" }}
 <article>
   <h1>{{ .Title }}</h1>
-  {{- if .Params.archived }}
-  <p class="notice">この記事はアーカイブされています。</p>
-  {{- end }}
   <p class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
     {{ range .GetTerms "tags" }}<a class="tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}

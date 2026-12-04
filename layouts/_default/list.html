@@ -2,7 +2,6 @@
 <h1>{{ .Title }}</h1>
 {{ .Content }}
 {{- $pages := cond (eq .Kind "term") .Pages .RegularPagesRecursive }}
-{{- $pages = where $pages "Params.archived" "ne" true }}
 <ul class="posts">
   {{ range $pages.ByPublishDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
 </ul>

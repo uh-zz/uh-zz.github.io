@@ -113,6 +113,3 @@ IC(Individual Contributor)というキャリアがあるのかというのと、
 
 本業と学業、どちらも進捗出していくぞ〜
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)

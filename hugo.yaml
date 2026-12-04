@@ -26,7 +26,7 @@ markup:
     endLevel: 4
   goldmark:
     renderer:
-      # 記事中の <iframe>（SpeakerDeck / Notion）のため。自分の記事だけを書く前提で許可
+      # 記事中の <iframe>（SpeakerDeck など）のため。自分の記事だけを書く前提で許可
       unsafe: true
   highlight:
     noClasses: false # インライン style を出さない（CSP のため）

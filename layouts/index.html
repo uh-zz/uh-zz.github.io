@@ -15,7 +15,7 @@
 <section>
   <h2>Recent posts</h2>
   <ul class="posts">
-    {{ range first 10 (where (where site.RegularPages "Section" "posts") "Params.archived" "ne" true).ByPublishDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
+    {{ range first 10 (where site.RegularPages "Section" "posts").ByPublishDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
   </ul>
   <p><a href="{{ "/posts/" | relURL }}">すべての記事 →</a></p>
 </section>

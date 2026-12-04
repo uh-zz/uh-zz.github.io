@@ -238,6 +238,3 @@ Go の`if err != nil`で毎回エラーチェックしてるのはこれに則�
 
 折に触れてて再読したいと思います。
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)

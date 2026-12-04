@@ -291,6 +291,3 @@ Go アドベントカレンダーに書いた[Trivy の WebAssembly 拡張機能
 
 今年はあまり本を読んでいなかったものの、仕事や尊敬する人との会話の中で学ぶことが多かった 1 年でした。
 
-## 備考
-
-表紙イラスト：[Loose Drawing](https://loosedrawing.com/)

@@ -18,12 +18,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- /* GitHub Pages は HTTP ヘッダを付けられないため meta で CSP を設定する。
        スクリプトは GoatCounter 以外すべて拒否、埋め込み(iframe)は許可リスト方式 */ -}}
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; script-src 'self'{{ with site.Params.goatCounter }} https://gc.zgo.at{{ end }}; connect-src 'self'{{ with site.Params.goatCounter }} https://{{ . }}.goatcounter.com{{ end }}; frame-src https://speakerdeck.com https://www.youtube-nocookie.com https://*.notion.site; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; script-src 'self'{{ with site.Params.goatCounter }} https://gc.zgo.at{{ end }}; connect-src 'self'{{ with site.Params.goatCounter }} https://{{ . }}.goatcounter.com{{ end }}; frame-src https://speakerdeck.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{{ $title }}</title>
-{{- if .Params.archived }}
-<meta name="robots" content="noindex">
-{{- end }}
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" href="{{ "images/bio.jpg" | relURL }}">
