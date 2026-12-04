@@ -10,7 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['Development', 'poem']
+tags: ['読書', 'ソフトウェア開発']
 categories: ['Development', 'poem']
 ---
 

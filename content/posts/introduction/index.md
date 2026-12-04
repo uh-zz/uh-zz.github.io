@@ -9,7 +9,7 @@ menu:
     weight: 1
 images:
   - images/bio_1.jpg
-tags: ['Basic']
+tags: ['自己紹介']
 categories: ['Basic']
 ---
 

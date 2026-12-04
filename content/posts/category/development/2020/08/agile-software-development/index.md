@@ -10,7 +10,7 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['Development']
+tags: ['アジャイル', '開発プロセス']
 categories: ['Development']
 ---
 
