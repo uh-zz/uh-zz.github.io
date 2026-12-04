@@ -1,0 +1,50 @@
+{{- $css := resources.Match "css/*.css" | resources.Concat "css/site.css" | minify | fingerprint -}}
+{{- $title := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) -}}
+{{- $desc := or .Description .Params.description site.Params.description -}}
+{{- /* OGP 画像の優先順: front matter の ogp/ 配下 > scripts/gen-ogp.sh が作った自動画像 > 既定画像 */ -}}
+{{- $img := site.Params.ogImage -}}
+{{- $first := "" -}}
+{{- with .Params.images }}{{ $first = index . 0 }}{{ end -}}
+{{- $auto := "" -}}
+{{- with .File }}{{ $auto = printf "ogp/auto/%s.png" (replace (strings.TrimSuffix "/" .Dir) "/" "-") }}{{ end -}}
+{{- if strings.HasPrefix $first "ogp/" -}}
+  {{- $img = $first -}}
+{{- else if and $auto (fileExists (path.Join "static" $auto)) -}}
+  {{- $img = $auto -}}
+{{- else if $first -}}
+  {{- $img = $first -}}
+{{- end -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- /* GitHub Pages は HTTP ヘッダを付けられないため meta で CSP を設定する。
+       スクリプトは GoatCounter 以外すべて拒否、埋め込み(iframe)は許可リスト方式 */ -}}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; script-src 'self'{{ with site.Params.goatCounter }} https://gc.zgo.at{{ end }}; connect-src 'self'{{ with site.Params.goatCounter }} https://{{ . }}.goatcounter.com{{ end }}; frame-src https://speakerdeck.com https://www.youtube-nocookie.com https://*.notion.site; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "images/bio.jpg" | relURL }}">
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ range .AlternativeOutputFormats -}}
+<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{ end -}}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $img | absURL }}">
+<meta property="og:image:alt" content="{{ .Title }}">
+{{- if .IsPage }}
+<meta property="article:published_time" content="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $img | absURL }}">
+{{- with site.Params.goatCounter }}
+{{- if hugo.IsProduction }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}
+{{- end }}

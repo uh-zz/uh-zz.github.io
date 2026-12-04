@@ -3,41 +3,71 @@ name: GitHub Pages
 on:
   push:
     branches:
-      - source # Set a branch name to trigger deployment
-  pull_request:
+      - source
+  pull_request: # ビルド確認のみ。デプロイはしない
+
+env:
+  HUGO_VERSION: 0.171.0
+  TCARDGEN_VERSION: v0.10.0
+  KINTO_COMMIT: 6886bb27d5c4de48d66ee87d7a5143220e4b88dd
+
+permissions:
+  contents: read
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    concurrency:
-      group: ${{ github.workflow }}-${{ github.ref }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
-          submodules: true # Fetch Hugo themes (true OR recursive)
-          fetch-depth: 0 # Fetch all history for .GitInfo and .Lastmod
+          fetch-depth: 0 # .GitInfo / .Lastmod 用
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: 'latest'
-          extended: true
+        run: |
+          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          curl -fsSLO "$base/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl -fsSLO "$base/hugo_${HUGO_VERSION}_checksums.txt"
+          sha256sum --ignore-missing -c "hugo_${HUGO_VERSION}_checksums.txt"
+          sudo tar -xzf "hugo_${HUGO_VERSION}_linux-amd64.tar.gz" -C /usr/local/bin hugo
+          hugo version
 
-      - name: Install npm
-        run: npm install
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+
+      - name: Install tcardgen
+        run: go install github.com/Ladicle/tcardgen@${{ env.TCARDGEN_VERSION }}
+
+      - name: Fetch fonts (Kinto Sans, OFL)
+        run: |
+          git clone --quiet https://github.com/ookamiinc/kinto /tmp/kinto
+          git -C /tmp/kinto checkout --quiet "$KINTO_COMMIT"
+          mkdir -p /tmp/fonts
+          cp /tmp/kinto/"Kinto Sans"/KintoSans-{Bold,Medium,Regular}.ttf /tmp/fonts/
+
+      - name: Generate OGP images
+        run: scripts/gen-ogp.sh /tmp/fonts
 
       - name: Build
         run: hugo --minify
 
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
-        # If you're changing the branch from main,
-        # also change the `main` in `refs/heads/main`
-        # below accordingly.
-        # if: ${{ github.ref == 'refs/heads/main' }}
+      - uses: actions/upload-pages-artifact@v5
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: main
-          publish_dir: ./public
+          path: public
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/source'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write # Pages へのデプロイ
+      id-token: write # デプロイ元の検証 (OIDC)
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
