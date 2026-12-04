@@ -4,12 +4,6 @@ description: Go Conference 20224 に参加してきた感想です
 author: ['@_uhzz_']
 lastmod: 2024-06-11T00:00:00+09:00
 publishDate: 2024-06-11T00:00:00+09:00
-menu:
-  sidebar:
-    name: 'Go Conference 2024に参加レポ'
-    identifier: go-conference-2024
-    parent: look-back-on
-    weight: 40
 images:
   - ogp/go_conference_2024.png
 tags: ['Go', 'カンファレンス', '登壇']

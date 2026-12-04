@@ -2,14 +2,6 @@
 title: 'Semantic Versioning'
 date: 2020-08-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: Semantic Versioning
-    identifier: semantic-versioning
-    parent: oss
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['OSS', 'バージョニング']
 categories: ['oss']
 ---

@@ -2,14 +2,6 @@
 title: 'プロセス管理'
 date: 2020-07-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: プロセス管理
-    identifier: process-management
-    parent: computer-science
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['コンピュータサイエンス', 'OS']
 categories: ['computer-science']
 ---

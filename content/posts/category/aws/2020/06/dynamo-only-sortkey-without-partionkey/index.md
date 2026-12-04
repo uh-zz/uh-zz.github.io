@@ -2,14 +2,6 @@
 title: 'DynamoDB のソートキーだけで絞り込みたいとき'
 date: 2020-06-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: DynamoDB のソートキーだけで絞り込みたいとき
-    identifier: dynamo-only-sortkey-without-partionkey
-    parent: aws
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['AWS', 'DynamoDB']
 categories: ['AWS', 'DynamoDB']
 ---

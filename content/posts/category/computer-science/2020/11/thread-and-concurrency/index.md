@@ -2,14 +2,6 @@
 title: 'スレッドと並行処理'
 date: 2020-10-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: スレッドと並行処理
-    identifier: thread-and-concurrency
-    parent: computer-science
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['コンピュータサイエンス', 'OS', '並行処理']
 categories: ['computer-science']
 ---

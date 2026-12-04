@@ -4,12 +4,6 @@ description: 2024年を振り返りました
 author: ['@_uhzz_']
 lastmod: 2024-12-31T00:00:00+09:00
 publishDate: 2024-12-31T00:00:00+09:00
-menu:
-  sidebar:
-    name: 2024年の振り返り
-    identifier: 2024-look-back-on
-    parent: look-back-on
-    weight: 30
 images:
   - ogp/lookbackon_2024.png
 tags: ['振り返り', '大学', '副業']

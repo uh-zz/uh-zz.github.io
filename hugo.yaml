@@ -7,8 +7,6 @@ enableEmoji: true
 enableGitInfo: true
 # 日本語の文字数を正しく数える（目次・要約・読了時間のため）
 hasCJKLanguage: true
-pagination:
-  pagerSize: 30
 
 frontmatter:
   date:
@@ -33,11 +31,6 @@ markup:
   highlight:
     noClasses: false # インライン style を出さない（CSP のため）
 
-# 外部サービス埋め込みの追跡を抑える
-privacy:
-  youtube:
-    privacyEnhanced: true # youtube-nocookie.com を使う
-
 # 外部へのビルド時アクセスは X の oEmbed (ツイート本文の取得) だけを許可する
 security:
   http:
@@ -48,8 +41,7 @@ outputs:
   home: [HTML, RSS]
 
 params:
-  author: Reo Uehara
+  copyright: Copyright © 2026 uh-zz, All rights reserved.
   ogImage: images/bio_1.jpg
-  gitRepo: https://github.com/uh-zz/uh-zz.github.io
   # GoatCounter のコード。空にすると計測スクリプトを一切読み込まない
   goatCounter: uh-zz

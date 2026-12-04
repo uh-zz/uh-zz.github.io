@@ -4,12 +4,6 @@ description: 2025年を振り返りました
 author: ['@_uhzz_']
 lastmod: 2025-12-31T03:56:24+09:00
 publishDate: 2025-12-31T12:32:01+09:00
-menu:
-  sidebar:
-    name: 2025年の振り返り
-    identifier: 2025-look-back-on
-    parent: look-back-on
-    weight: 30
 images:
   - ogp/2025_12_31.png
 tags: ['振り返り', 'Go', 'カンファレンス', '大学', 'アクアリウム']

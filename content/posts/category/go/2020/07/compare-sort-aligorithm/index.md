@@ -2,14 +2,6 @@
 title: 'ソートアルゴリズムをGoで実装してみた'
 date: 2020-07-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: ソートアルゴリズム
-    identifier: sort-algorithm-with-go
-    parent: go
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['Go', 'アルゴリズム']
 categories: ['Go']
 ---

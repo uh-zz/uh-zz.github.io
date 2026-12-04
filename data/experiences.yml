@@ -1,0 +1,44 @@
+- company:
+    name: Finatext Ltd.
+    url: https://finatext.com/
+  positions:
+  - designation: Software Engineer
+    start: Mar 2024
+- company:
+    name: TRIBEAT CO., LTD.
+    url: https://tribeat.com/
+  positions:
+  - designation: Software Engineer (Side Job)
+    start: Jan 2024
+    end: Jun 2025
+- company:
+    name: Kyash Inc.
+    url: https://www.kyash.co/
+  positions:
+  - designation: Software Engineer
+    start: Nov 2022
+    end: Feb 2023
+- company:
+    name: Fukurou Labo, inc.
+    url: https://fukurou-labo.co.jp/
+  positions:
+  - designation: Software Engineer (Side Job)
+    start: Feb 2023
+    end: Dec 2023
+  - designation: Software Engineer
+    start: Apr 2021
+    end: Oct 2022
+- company:
+    name: AvintonJapan Co.,Ltd.
+    url: https://avinton.com/
+  positions:
+  - designation: Software Engineer
+    start: May 2019
+    end: Mar 2021
+- company:
+    name: Toyo Systems Development Co.,Ltd.
+    url: https://www.tsknet.co.jp/
+  positions:
+  - designation: Network Engineer
+    start: Apr 2018
+    end: Apr 2019

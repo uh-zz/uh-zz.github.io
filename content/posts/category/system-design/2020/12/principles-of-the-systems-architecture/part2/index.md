@@ -2,14 +2,6 @@
 title: 'システム設計-part2-'
 date: 2020-12-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: システム設計-part2-
-    identifier: principles-of-the-systems-architecture-part2
-    parent: system-design
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['システム設計', 'DDD']
 categories: ['system-design', 'ddd']
 ---

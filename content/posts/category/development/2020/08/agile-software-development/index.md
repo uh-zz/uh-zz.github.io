@@ -2,14 +2,6 @@
 title: 'アジャイル開発'
 date: 2020-06-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: アジャイル開発
-    identifier: agile-software-development
-    parent: development
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['アジャイル', '開発プロセス']
 categories: ['Development']
 ---

@@ -2,14 +2,6 @@
 title: '達人プログラマーとは'
 date: 2021-03-05T18:07:06+09:00
 description:
-menu:
-  sidebar:
-    name: 達人プログラマーとは
-    identifier: pragmatic-programmer
-    parent: development
-    weight: 10
-images:
-  - images/bio_1.jpg
 tags: ['読書', 'ソフトウェア開発']
 categories: ['Development', 'poem']
 ---
