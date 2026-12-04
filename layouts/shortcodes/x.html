@@ -1,2 +1,29 @@
-{{- /* X(旧Twitter)の埋め込みは外部スクリプトを読み込むため使わず、リンクだけ出す */ -}}
-<p class="embed-link"><a rel="noopener" href="https://x.com/{{ .Get "user" }}/status/{{ .Get "id" }}">𝕏 @{{ .Get "user" }} のポストを見る</a></p>
+{{- /*
+  X(旧Twitter)の埋め込み。外部スクリプトは使わない。
+  ビルド時に oEmbed でツイート本文を取得し、テキストだけを取り出して自分で描画する
+  （Twitter が返す HTML はそのまま埋め込まない）。取得できなければリンク表示に戻る。
+*/ -}}
+{{- $user := .Get "user" -}}
+{{- $id := .Get "id" -}}
+{{- $url := printf "https://x.com/%s/status/%s" $user $id -}}
+{{- $endpoint := site.Params.xOembed | default "https://publish.twitter.com/oembed" -}}
+{{- $text := "" -}}
+{{- $api := printf "%s?url=%s&omit_script=1&dnt=1" $endpoint (urlquery $url) -}}
+{{- with try (resources.GetRemote $api) -}}
+  {{- if .Err -}}
+    {{- warnf "x shortcode: oEmbed 取得失敗 (%s): %s" $url .Err -}}
+  {{- else -}}
+    {{- with .Value -}}
+      {{- $data := .Content | transform.Unmarshal -}}
+      {{- with $data.html -}}{{- $text = . | plainify | htmlUnescape | strings.TrimSpace -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $text -}}
+<blockquote class="tweet">
+  <p>{{ $text }}</p>
+  <a rel="noopener" href="{{ $url }}">X で見る</a>
+</blockquote>
+{{- else -}}
+<p class="embed-link"><a rel="noopener" href="{{ $url }}">X の投稿を見る (@{{ $user }})</a></p>
+{{- end -}}
