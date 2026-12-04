@@ -13,7 +13,7 @@ hugo server
 ## 構成
 
 - `layouts/` … テンプレート (トップ / 一覧 / 記事 / タグ / 404 とショートコード `img` `x` `youtube`)
-- `assets/css/` … CSS。ダークモードは `prefers-color-scheme` のみ (JS なし)。`chroma.css` はコードハイライト用 (`hugo gen chromastyles` で生成)
+- `assets/css/` … CSS。ライトテーマのみ (JS なし)。`chroma.css` はコードハイライト用 (`hugo gen chromastyles` で生成)
 - `data/` … プロフィール・経歴 (トップに表示)
 
 ## セキュリティ方針

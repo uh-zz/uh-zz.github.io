@@ -1,9 +1,6 @@
 :root {
   --bg: #fff; --fg: #222; --muted: #666; --link: #0b5cad; --border: #e2e2e2; --code-bg: #f6f8fa;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #151515; --fg: #e6e6e6; --muted: #9a9a9a; --link: #7ab7ff; --border: #333; --code-bg: #1e1e1e; }
-}
 * { box-sizing: border-box; }
 body {
   margin: 0 auto; padding: 0 1rem; max-width: 46rem;
