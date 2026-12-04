@@ -2,7 +2,7 @@
 {{- $a := site.Data.author -}}
 {{- $s := site.Data.en.sections -}}
 <section id="about" class="profile">
-  <img src="{{ ($a.image | default "images/bio.jpg") | absURL }}" alt="" width="96" height="96">
+  <img src="{{ ($a.image | default "images/bio.jpg") | relURL }}" alt="" width="96" height="96">
   <div>
     <h1>{{ $a.name }}</h1>
     {{ range $a.summary }}<p>{{ . }}</p>{{ end }}
