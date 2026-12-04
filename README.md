@@ -36,6 +36,10 @@ hugo new posts/category/go/2026/12/04/index.md
 - X の埋め込み (`{{< x user="..." id="..." >}}`) は外部スクリプトを読み込まない。ビルド時に oEmbed (`publish.x.com`) からツイート本文のテキストだけを取得して描画し、取得できなければリンク表示に戻る（ビルドは失敗しない。警告がログに出る）。ビルド時の外部アクセスは `hugo.yaml` の `security.http.urls` でこの 1 つだけ許可している
 - 記事内の生 HTML は許可している (`markup.goldmark.renderer.unsafe`)。自分の記事だけを書く前提
 
+### 記事をアーカイブする
+
+front matter に `archived: true`（と、サイトマップから外す `sitemap: {disable: true}`）を足す。URL は残したまま、一覧・トップ・タグ・RSS・サイトマップから外れ、`noindex` になる。`/archive/`（フッターのリンク）から一覧できる。
+
 ## OGP 画像
 
 - 記事の front matter で `images: [ogp/xxx.png]` を指定するとそれを使う
