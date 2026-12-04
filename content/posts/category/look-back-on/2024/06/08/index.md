@@ -30,7 +30,7 @@ Go Conference で登壇デビューできた感想と、リアタイできた発
 
 当日の発表スライドはこちらです
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/3e521da6f3e84afab30dd21521cc361d" title="自動生成されたhttpエンドポイントごとにカスタムミドルウェアを挿入したい話" allowfullscreen="true" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 60%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/3e521da6f3e84afab30dd21521cc361d" title="自動生成されたhttpエンドポイントごとにカスタムミドルウェアを挿入したい話" allowfullscreen="true" data-ratio="1.7777777777777777"></iframe>
 
 https://gocon.jp/2024/sessions/21/
 
@@ -131,7 +131,7 @@ for user, err := range seq {
 
 #### Dive into gomock / Go Conference 2024
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/5e9a720ed31f40849f97e56eb006cd0b" title="Dive into gomock / Go Conference 2024" allowfullscreen="true" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 60%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/5e9a720ed31f40849f97e56eb006cd0b" title="Dive into gomock / Go Conference 2024" allowfullscreen="true" data-ratio="1.7777777777777777"></iframe>
 
 gomock は普段の開発でも使っているものの、まだまだ知らないメソッドや機能があることを知ることができた。
 
@@ -149,7 +149,7 @@ reflect mode は他ライブラリの interface からも対象にできるみ�
 
 #### Cleanup handling in Go / Go Conference 2024
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/d5ccbb093fbd40588a8ead499c2f4ffc" title="Cleanup handling in Go / Go Conference 2024" allowfullscreen="true" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 60%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/d5ccbb093fbd40588a8ead499c2f4ffc" title="Cleanup handling in Go / Go Conference 2024" allowfullscreen="true" data-ratio="1.7777777777777777"></iframe>
 
 各方面のクリーンアップ関数の比較をしてくださっていて、改めて `defer` って賢いんだなと思った。
 
@@ -171,7 +171,7 @@ const 修飾を導入できても安全性は限定的になってしまう。
 
 #### バイナリを眺めてわかる gob encoding の仕様と性質、適切な使い方 / understanding gob encoding
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/86b4990309364a7aac14180fc2c7dad3" title="バイナリを眺めてわかる gob encoding の仕様と性質、適切な使い方 / understanding gob encoding" allowfullscreen="true" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 60%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/86b4990309364a7aac14180fc2c7dad3" title="バイナリを眺めてわかる gob encoding の仕様と性質、適切な使い方 / understanding gob encoding" allowfullscreen="true" data-ratio="1.7777777777777777"></iframe>
 
 gob に関しては転送効率が良い、という浅い知識しかなかったので、この発表はさらに踏み込んだ内容で面白かったです。
 

@@ -1,0 +1,30 @@
+{{- $css := resources.Match "css/*.css" | resources.Concat "css/site.css" | minify | fingerprint -}}
+{{- $title := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) -}}
+{{- $desc := or .Description .Params.description site.Params.description -}}
+{{- $img := or (index .Params.images 0) site.Params.ogImage -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- /* GitHub Pages は HTTP ヘッダを付けられないため meta で CSP を設定する。
+       スクリプトは GoatCounter 以外すべて拒否、埋め込み(iframe)は許可リスト方式 */ -}}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'self'; font-src 'self'; script-src 'self'{{ with site.Params.goatCounter }} https://gc.zgo.at{{ end }}; connect-src 'self'{{ with site.Params.goatCounter }} https://{{ . }}.goatcounter.com{{ end }}; frame-src https://speakerdeck.com https://www.youtube-nocookie.com https://*.notion.site; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "images/bio.jpg" | absURL }}">
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ range .AlternativeOutputFormats -}}
+<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{ end -}}
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $img | absURL }}">
+<meta name="twitter:card" content="summary_large_image">
+{{- with site.Params.goatCounter }}
+{{- if hugo.IsProduction }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}
+{{- end }}
