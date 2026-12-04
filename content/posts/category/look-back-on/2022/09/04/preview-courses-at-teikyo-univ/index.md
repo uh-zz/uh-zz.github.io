@@ -10,8 +10,9 @@ menu:
     weight: 10
 images:
   - images/bio_1.jpg
-tags: ['大学', 'Notion']
-categories: ['Basic']
+archived: true
+sitemap:
+  disable: true
 ---
 
 ## ご連絡
