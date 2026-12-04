@@ -103,11 +103,6 @@ categories: ['雑談']
 
 来年はいよいよ 30 代に突入するので、周囲に貢献できるよう積極的にギバーに徹することを抱負にします。
 
-## バックナンバー
-
-- [2021 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2021/)
-- [2022 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2022/12/31/)
-- [2023 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2023/12/24/)
-- [2024 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2024/12/31/)
+## 備考
 
 表紙イラスト：[Loose Drawing](https://loosedrawing.com/)

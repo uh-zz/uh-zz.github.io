@@ -20,12 +20,6 @@ categories: ['雑談']
 
 今年も気がつけばあっという間の一年でした。
 
-## バックナンバー
-
-- [2021 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2021/)
-- [2022 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2022/12/31/)
-- [2023 年の振り返り](https://uh-zz.github.io/posts/category/look-back-on/2023/12/24/)
-
 ### 2024/01
 
 #### 仕事
