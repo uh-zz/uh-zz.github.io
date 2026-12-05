@@ -17,23 +17,4 @@
   </ul>
   <p><a href="{{ "/posts/" | relURL }}">すべての記事 →</a></p>
 </section>
-
-<section>
-  <h2>Experiences</h2>
-  <ul class="plain">
-    {{ range hugo.Data.experiences }}{{ $c := .company }}{{ range .positions }}
-    <li><strong><a href="{{ $c.url }}" rel="noopener">{{ $c.name }}</a></strong> — {{ .designation }}
-      <span class="muted">{{ .start }} – {{ .end | default "Present" }}</span></li>
-    {{ end }}{{ end }}
-  </ul>
-</section>
-
-<section>
-  <h2>Education</h2>
-  <ul class="plain">
-    {{ range hugo.Data.education }}
-    <li><strong>{{ .institution }}</strong> — {{ .name }} <span class="muted">{{ .timeframe }}</span></li>
-    {{ end }}
-  </ul>
-</section>
 {{ end }}
