@@ -20,7 +20,7 @@ categories: ['Go']
 
 以下「[ソートを極める！ 〜 なぜソートを学ぶのか 〜][ソートを極める！ 〜 なぜソートを学ぶのか 〜]」を元に実装してみた（なるべくソースを見ないで実装を試みたがマージする箇所は折れた、、）
 
-```
+```go
 package main
 
 import (
@@ -42,7 +42,7 @@ MergeSort(&input, 0, inputLength)
 }
 
 // MergeSort マージソート
-func MergeSort(input \*[]int, left, right int) {
+func MergeSort(input *[]int, left, right int) {
 
     // 要素数1つの場合は抜ける
     if right-left == 1 {
@@ -96,7 +96,7 @@ MergeSort(input, middle, right)
 
 これも「[ソートを極める！ 〜 なぜソートを学ぶのか 〜][ソートを極める！ 〜 なぜソートを学ぶのか 〜]」を元に実装してみた
 
-```
+```go
 package main
 
 import (

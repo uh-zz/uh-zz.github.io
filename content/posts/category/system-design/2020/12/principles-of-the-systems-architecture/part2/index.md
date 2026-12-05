@@ -20,7 +20,7 @@ categories: ['system-design', 'ddd']
 
 **ありがちな`if-else`をつなげた(例 1)**
 
-```
+```java
 Yen fee() {
   Yen result;
 
@@ -37,7 +37,7 @@ Yen fee() {
 
 **さっきのコードからローカル変数を抜いて結果をすぐに`return`するようにした(例 2)**
 
-```
+```java
 Yen fee() {
     if (isChild()) {
     	return chidFee();
@@ -55,7 +55,7 @@ Yen fee() {
 
 **上記の例 2 から`else`を抜いた(例 3)**
 
-```
+```java
 Yen fee() {
     if (isChild()) return chidFee();
     if (isSenior()) return seniorFee();
@@ -74,7 +74,7 @@ Yen fee() {
 
 **インターフェースを用意する(例 4)**
 
-```
+```java
 interface Fee {
   Yen yen();
   String label();
@@ -105,7 +105,7 @@ class ChildFee implements Fee {
 
 **使う側(例 5)**
 
-```
+```java
 class Reservation {
   List<Fee> fees; // 大人と子供のリスト
 
@@ -146,7 +146,7 @@ if 文を使わずに済むと見通しがよいですね。
 
 **列挙型を使って料金区分ごとのロジックを表現(例 6)**
 
-```
+```java
 enum FeeType {
   adult(new AdultFee());
   child(new ChidFee());
@@ -170,7 +170,7 @@ enum FeeType {
 
 **使う側(例 7)**
 
-```
+```java
 Yen feeFor(Stirng feeTypeName) {
   FeeType feeType = FeeType.valueOf(feeTypeName);
 

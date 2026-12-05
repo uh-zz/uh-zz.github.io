@@ -66,7 +66,7 @@ categories: ['computer-science']
 
 (ほぼコメントつけただけですが)
 
-```
+```go
 package main
 
 import (
@@ -121,7 +121,7 @@ func main() {
 }
 ```
 
-```
+```text
 // 結果
 worker 3 started  job 1
 worker 1 started  job 2

@@ -24,7 +24,7 @@ Java で変数を扱うとき、int や String などで型定義しがちな初
 
 値オブジェクトクラスはこんなかんじ
 
-```
+```java
 class Quantity {
 
     static final int MIN = 1;
@@ -50,7 +50,7 @@ class Quantity {
 
 そして参照はこんなかんじ
 
-```
+```java
 Quantity quantity = new Quantity(50);
 ```
 
@@ -82,7 +82,7 @@ Quantity quantity = new Quantity(50);
 
 クラスはこんなかんじ
 
-```
+```java
 class Customers {
   List<Customer> cutomers;
 
@@ -108,7 +108,7 @@ Customer に関するロジックを寄せ集めたような感じです。
 
 もしも getList()が欲しくなる禁断症状があった時に有効な方法は、`同じ型のコレクションオブジェクト`を返すことです。
 
-```
+```java
 class Customers {
   List<Customer> customers;
 
@@ -121,7 +121,7 @@ class Customers {
 
 こうすることで、既存の customers を渡すことなく新しいオブジェクトを生成して返します。または、`変更不可`にして返します。
 
-```
+```java
 class Customers {
   List<Customer> customers;
 

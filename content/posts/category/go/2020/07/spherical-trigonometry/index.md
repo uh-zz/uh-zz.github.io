@@ -33,7 +33,7 @@ categories: ['Go']
 
 [球面三角法を利用した２点間の距離計算][球面三角法を利用した２点間の距離計算]
 
-```
+```go
 package main
 
 import "math"

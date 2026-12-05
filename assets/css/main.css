@@ -1,5 +1,5 @@
 :root {
-  --bg: #fff; --fg: #222; --muted: #666; --link: #0b5cad; --border: #e2e2e2; --code-bg: #f6f8fa;
+  --bg: #fff; --fg: #222; --muted: #666; --link: #0b5cad; --border: #00add8; --code-bg: #f6f8fa;
 }
 * { box-sizing: border-box; }
 body {
