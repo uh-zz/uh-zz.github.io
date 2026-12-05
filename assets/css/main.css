@@ -55,3 +55,4 @@ html { scroll-behavior: smooth; }
 .align-left { text-align: left; }
 .align-center { text-align: center; }
 .align-right { text-align: right; }
+.embed-link { font-size: .9rem; margin: .3rem 0 1.2rem; }
