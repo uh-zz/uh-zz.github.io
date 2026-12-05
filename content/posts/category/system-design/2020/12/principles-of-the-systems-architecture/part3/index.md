@@ -30,7 +30,7 @@ categories: ['system-design', 'ddd']
 
 データとロジックを 1 つのクラスに閉じてしまおうという考え方です。
 
-```
+```java
 class PersonName {
   private String firstName;
 
