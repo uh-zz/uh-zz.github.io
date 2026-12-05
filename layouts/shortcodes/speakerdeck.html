@@ -1,4 +1,4 @@
 {{- $id := .Get "id" -}}
 {{- if not (findRE `^[0-9a-f]{32}$` $id) }}{{ errorf "speakerdeck: invalid id %q (%s)" $id .Position }}{{ end -}}
 {{- $cls := cond (eq (.Get "ratio") "4 / 3") "speakerdeck-iframe ratio-4-3" "speakerdeck-iframe" -}}
-<iframe class="{{ $cls }}" src="https://speakerdeck.com/player/{{ $id }}" title="{{ .Get "title" }}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe class="{{ $cls }}" src="https://speakerdeck.com/player/{{ $id }}" title="{{ .Get "title" }}" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
