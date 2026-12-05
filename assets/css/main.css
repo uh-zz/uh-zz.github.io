@@ -56,6 +56,9 @@ html { scroll-behavior: smooth; }
 .align-center { text-align: center; }
 .align-right { text-align: right; }
 .embed-link { font-size: .9rem; margin: .3rem 0 1.2rem; }
-.copy-link { display: inline-flex; vertical-align: middle; margin-left: .6rem; padding: .15rem; color: var(--link); background: none; border: 0; cursor: pointer; }
+.copy-link { display: inline-flex; vertical-align: middle; padding: .15rem; color: var(--link); background: none; border: 0; cursor: pointer; }
 .copy-link svg { width: 1.1rem; height: 1.1rem; }
 .copy-msg { margin-left: .3rem; font-size: .85rem; }
+.meta { display: flex; justify-content: space-between; align-items: center; margin: .5rem 0 0; }
+.tags { margin: .3rem 0 1rem; }
+.tags .tag { margin: 0 .8rem 0 0; }
