@@ -56,3 +56,4 @@ html { scroll-behavior: smooth; }
 .align-center { text-align: center; }
 .align-right { text-align: right; }
 .embed-link { font-size: .9rem; margin: .3rem 0 1.2rem; }
+.copy-link { font: inherit; color: var(--link); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
