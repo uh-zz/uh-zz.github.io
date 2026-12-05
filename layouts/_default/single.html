@@ -4,6 +4,7 @@
   <p class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
     {{ range .GetTerms "tags" }}<a class="tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
+    <button type="button" class="copy-link" data-url="{{ .Permalink }}" aria-label="記事のリンクをコピー" title="リンクをコピー" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button><span class="copy-msg" role="status"></span>
   </p>
   {{- if and (ge (len .Fragments.Identifiers) 3) .TableOfContents }}
   <details class="toc"><summary>目次</summary>{{ .TableOfContents }}</details>
@@ -11,7 +12,6 @@
   <div class="content">{{ .Content }}</div>
   <nav class="post-end" aria-label="記事の末尾">
     <a href="#top">↑ ページの先頭へ</a>
-    <button type="button" class="copy-link" data-url="{{ .Permalink }}" hidden>リンクをコピー</button>
     <a href="{{ "/posts/" | relURL }}">← 記事一覧へ</a>
   </nav>
 </article>
