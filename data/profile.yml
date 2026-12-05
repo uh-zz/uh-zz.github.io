@@ -2,8 +2,11 @@ name: Reo Uehara
 image: images/bio.jpg
 socialLinks:
 - name: X
+  handle: '@_uhzz_'
   url: https://x.com/_uhzz_
-- name: Github
+- name: GitHub
+  handle: uh-zz
   url: https://www.github.com/uh-zz
 - name: LinkedIn
+  handle: reo-uehara
   url: https://www.linkedin.com/in/reo-uehara-81b327209/
