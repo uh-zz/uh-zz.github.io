@@ -4,9 +4,10 @@
   <img src="{{ $p.image | relURL }}" alt="" width="96" height="96">
   <div>
     <h1>{{ $p.name }}</h1>
-    <p class="links">
-      {{ range $p.socialLinks }}<a rel="me noopener" href="{{ .url }}">{{ .name }}</a>{{ end }}
-    </p>
+    <dl class="links">
+      {{ range $p.socialLinks }}<dt>{{ .name }}</dt><dd><a rel="me noopener" href="{{ .url }}">{{ .handle }}</a></dd>
+      {{ end }}
+    </dl>
   </div>
 </section>
 
