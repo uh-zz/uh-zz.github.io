@@ -53,8 +53,6 @@ categories: ['雑談']
 
 ### Go Conference 2026
 
-{{< img src="/posts/category/look-back-on/2026/12/31/tinygo.JPG" title="Go Conference 2026 のバッジ" width="400" >}}
-
 今年はブーススタッフとして参加しました。
 
 - 来てくれた方と雑談しました
@@ -68,6 +66,8 @@ ZATSU ブログデビューもできて、とてもうれしかったです。
 [ZATSU ブログ](https://konifar-zatsu.hatenadiary.jp/entry/2026/09/11/215125)
 
 ### TinyGo Conference
+
+{{< img src="/posts/category/look-back-on/2026/12/31/tinygo.JPG" title="TinyGo Conference のバッジ" width="400" >}}
 
 翌月の TinyGo Conference では、はじめてはんだ付けを体験しました。
 
