@@ -1,0 +1,5 @@
+{{- /* はてなブログカード（hatenablog-parts.com）の埋め込み。インライン style を使わない（CSP 用）。
+       使い方: {{< blogcard "https://example.com/" >}} */ -}}
+{{- $url := .Get 0 | default (.Get "url") -}}
+{{- if not (findRE `^https?://` $url) }}{{ errorf "blogcard: invalid url %q (%s)" $url .Position }}{{ end -}}
+<iframe class="blogcard" src="https://hatenablog-parts.com/embed?url={{ $url | urlquery }}" title="{{ .Get "title" | default $url }}" loading="lazy" scrolling="no"></iframe>
