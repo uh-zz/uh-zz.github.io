@@ -67,6 +67,12 @@ ZATSU ブログデビューもできて、とてもうれしかったです。
 
 [ZATSU ブログ](https://konifar-zatsu.hatenadiary.jp/entry/2026/09/11/215125)
 
+### TinyGo Conference
+
+翌月の TinyGo Conference では、はじめてはんだ付けを体験しました。
+
+はんだ付けをたくさん褒めてもらいながら作れて、自己肯定感も上がりました。
+
 ## プライベート
 
 ### 水族館
