@@ -55,7 +55,7 @@ categories: ['雑談']
 
 今年はブーススタッフとして参加しました。
 
-{{< img src="/posts/category/look-back-on/2026/12/31/gocon.JPG" title=会社紹介CMににもちらっと >}}
+{{< img src="/posts/category/look-back-on/2026/12/31/gocon.JPG" title="会社紹介CMににもちらっと" >}}
 
 ブースに来てくれた方と雑談したり、ほかのブースにも遊びに行ったりしました。
 前職の同僚とはランチにも行けて、とても有意義でした。
