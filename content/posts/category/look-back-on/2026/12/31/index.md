@@ -83,13 +83,13 @@ ZATSU ブログデビューもできて、とてもうれしかったです。
 
 ### 水族館
 
-{{< img src="/posts/category/look-back-on/2026/12/31/0_aoao.JPG" title="aoao" >}}
+{{< img src="/posts/category/look-back-on/2026/12/31/0_aoao.JPG" title="" >}}
 
-{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan1.JPG" title="海響館 1" >}}
+{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan1.JPG" title="" >}}
 
-{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan2.JPG" title="海響館 2" >}}
+{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan2.JPG" title="" >}}
 
-{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan3.JPG" title="海響館 3" >}}
+{{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan3.JPG" title="" >}}
 
 TODO
 
