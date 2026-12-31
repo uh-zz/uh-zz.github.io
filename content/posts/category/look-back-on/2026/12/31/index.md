@@ -4,6 +4,8 @@ description: 2026年を振り返りました
 author: ['@_uhzz_']
 lastmod: 2026-12-31T22:09:54+09:00
 publishDate: 2026-12-31T00:00:00+09:00
+images:
+  - ogp/2026_12_31.jpg
 tags: ['振り返り', 'Go', 'カンファレンス', 'アクアリウム']
 categories: ['雑談']
 ---
