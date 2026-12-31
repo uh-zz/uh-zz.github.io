@@ -55,17 +55,18 @@ categories: ['雑談']
 
 今年はブーススタッフとして参加しました。
 
-- 来てくれた方と雑談しました
-- ほかのブースにも遊びに行きました
-- 前職の同僚とランチに行けて、とても有意義でした
+{{< img src="/posts/category/look-back-on/2026/12/31/gocon.JPG" title=会社紹介CMににもちらっと >}}
 
-konifar さんとは近況報告のほか、気になっていたこともいろいろ質問できました。お話しできた時間は、いい思い出になりました。
+ブースに来てくれた方と雑談したり、ほかのブースにも遊びに行ったりしました。
+前職の同僚とはランチにも行けて、とても有意義でした。
 
-ZATSU ブログデビューもできて、とても光栄でした。
+konifar さんとは近況報告を含めてお話できました。
 
-[ZATSU ブログ](https://konifar-zatsu.hatenadiary.jp/entry/2026/09/11/215125)
+時間を忘れるくらい話せたことに加えて、ZATSU ブログデビューもできたのはとても光栄でした。
 
-### TinyGo Conference
+{{< blogcard "https://konifar-zatsu.hatenadiary.jp/entry/2026/09/11/215125" >}}
+
+### TinyGo Conference 2026
 
 {{< img src="/posts/category/look-back-on/2026/12/31/tinygo.JPG" title="TinyGo Conference のバッジ" width="400" >}}
 
@@ -83,7 +84,13 @@ ZATSU ブログデビューもできて、とても光栄でした。
 
 ### 水族館
 
+今年行った水族館のハイライトです
+
+### [AOAO SAPPORO](https://aoao-sapporo.blue/)
+
 {{< img src="/posts/category/look-back-on/2026/12/31/0_aoao.JPG" title="" >}}
+
+
 
 {{< img src="/posts/category/look-back-on/2026/12/31/0_kaikyokan1.JPG" title="" >}}
 
