@@ -55,7 +55,17 @@ categories: ['雑談']
 
 {{< img src="/posts/category/look-back-on/2026/12/31/tinygo.JPG" title="Go Conference 2026 のバッジ" width="400" >}}
 
-TODO
+今年はブーススタッフとして参加しました。
+
+- 来てくれた方と雑談しました
+- ほかのブースにも遊びに行きました
+- 前職の同僚とランチに行けて、とても有意義でした
+
+konifar さんとも近況報告や気になる質問をいろいろできて、いい思い出になりました。
+
+ZATSU ブログデビューもできて、とてもうれしかったです。
+
+[ZATSU ブログ](https://konifar-zatsu.hatenadiary.jp/entry/2026/09/11/215125)
 
 ## プライベート
 
